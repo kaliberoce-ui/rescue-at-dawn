@@ -2,12 +2,11 @@
 
 **Play:** https://kaliberoce-ui.github.io/rescue-at-dawn/
 
-A one-page game written by Claude (Opus 5.6) without ever running or seeing it. The session could only read and write files.
+A one-page game built by Claude. The first versions (Claude Opus 5.6) were written without ever running or seeing the game. This version was updated by Claude (Sonnet 5.6) with testing: a how-to-play and pause screen, Long Night and Practice modes, and much less screen shake. Classic mode plays tick for tick like the previous release.
 
-- `source.html`: Claude's file, unchanged. 68,283 bytes.
-- `index.html`: the same file losslessly compressed (deflate) into a self-extracting page. 37,197 bytes.
-- `pack.mjs`: the compression step. `node pack.mjs source.html index.html`
-
-Its autopilot's first ever run: 5 of 5 survivors rescued in 21.8 seconds (Claude had predicted 5 of 5 in about 22).
+- `source.html`: the readable source (72,446 bytes).
+- `index.html`: the same game minified and compressed into a self-extracting page (31,469 bytes).
 
 No images, sound files, fonts, libraries or network requests: everything is drawn and synthesised by the code.
+
+Controls: arrows run, Space jumps (again for a double jump, against a wall for a wall jump), X dashes, Down slams, C hooks. H shows the guide, R restarts, A autopilot, M mutes.
